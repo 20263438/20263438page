@@ -1,0 +1,76 @@
+.tab input[type="radio"] { display: none; }
+
+.tab_button {
+    		display: inline-flex;
+    		justify-content: center;
+    		gap: 12px;
+    		background-color: #131a2a;
+    		padding: 8px;
+    		border-radius: 14px;
+    		border: 1px solid #1e293b;
+    		margin-bottom: 36px; }
+
+.tab_btn 	{
+    		padding: 12px 32px;
+    		font-family: 'GmarketSans', sans-serif;
+   		font-size: 17px;
+    		color: #94a3b8;
+    		border-radius: 10px;
+    		cursor: pointer;
+    		transition: all 0.25s ease;
+    		user-select: none; }
+
+.tab_btn:hover {
+    color: #f1f5f9;
+    background-color: #1e293b;
+}
+
+#openworld:checked ~ .tab_button label[for="openworld"],
+#rpg:checked ~ .tab_button label[for="rpg"],
+#sf:checked ~ .tab_button label[for="sf"] 
+		{
+    		background-color: #38bdf8;
+    		color: #0b0f19;
+    		box-shadow: 0 4px 14px rgba(56, 189, 248, 0.35); }
+
+.tab_panel { display: none;  animation: fadeIn 0.3s ease; }
+
+#openworld:checked ~ .tab_content #panel_openworld,
+#rpg:checked ~ .tab_content #panel_rpg,
+#sf:checked ~ .tab_content #panel_sf 
+		{ display: block; }
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
